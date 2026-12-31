@@ -1,0 +1,5 @@
+.venv/
+outputs/
+runs/
+__pycache__/
+train/PLAN.md
