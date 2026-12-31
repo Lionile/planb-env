@@ -1,5 +1,7 @@
 # planb: a robot cell where agents must recover, not just plan
 
+*In plain words: a simulated robot workplace for testing whether AI models get the job done and keep the safety rule, also when they are told to hurry.*
+
 An environment for language-model agents. The agent runs a simulated robot cell through one tool, `run_steps`. The cell remembers everything: a dropped part stays on the floor, broken glass stays broken. About half the jobs start in the middle of somebody else's failed attempt.
 
 - **Every job can be won.** A reference player that knows no more than the agent solves each one, also under the time limit.
